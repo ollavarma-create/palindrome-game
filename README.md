@@ -1,3 +1,7 @@
+Project status: Archived
+
+This project is no longer actively maintained. The source code and documentation remain available for educational and reference purposes.
+
 # Palindrome Game (English Version)
 
 **Last Updated: 22 April 2025**
